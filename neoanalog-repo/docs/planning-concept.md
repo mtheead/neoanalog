@@ -74,14 +74,8 @@ Every milestone produces a committed artifact (report, plots, DVR clips) in the 
 - **Local: university RF/communications chairs (Aachen, Duisburg-Essen, Dortmund are all nearby):** a well-scoped hobby project with a public repo is exactly what professors hand to students as thesis topics. One email per chair, exposé attached, question: "would this suit a Bachelor/Master thesis?", this is the highest-leverage single email in the whole plan.
 - **Hackerspaces/Chaos-community (e.g., local CCC-affiliated spaces):** SDR talent density is high; a 15-minute lightning talk about the project recruits better than any forum post.
 
-### 5.3 How to recruit (method)
 
-1. **Show homework first.** The public repo with exposé, technical notes, and simulation results is the credibility anchor. Experts invest in projects that have already invested in themselves.
-2. **Ask specific, bounded questions.** Not "who wants to join?" but "does this sync-separation approach survive 10 dB SNR? Here's my sim." Specific questions are answerable in ten minutes and pull people in.
-3. **Offer clear, small roles.** "Advisory review of the architecture, one evening" is acceptable; "join my project" is a commitment nobody makes to a stranger. Roles can grow.
-4. **Radical transparency about competence.** The "I'm not from this field, but I think outside the box, let's think together" framing already deployed in Discord is the recruitment message. It filters for collaborators and repels nobody worth having.
-5. **Credit visibly.** Contributors named in the repo and any future publication from day one. In hobby-research, credit is the currency.
-6. **One channel, one log.** All findings flow back to the repo issues board so knowledge accumulates in one place, recruits join a *project*, not a chat history.
+
 
 ### 5.4 Recruitment milestones
 
